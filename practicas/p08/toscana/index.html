@@ -4,30 +4,84 @@
       <title>Aventuras en la Toscana</title>
       <meta charset="utf-8">
       <style type="text/css">
-         body {background-color: #e2f2a9;}
-         h1, h2 {	
-            color: #65988a;
-         }
-         h1 {
-            font-size: 1.5em;
-         }
-         h2 {
-            font-family: Verdana, Geneva, sans-serif;
-            font-size: 1em;
-         }
-      </style>
-   </head>
-   <body>
-      <h1>Aventuras en la Toscana</h1>
-      <p>Esta es una breve crónica de mi visita a Italia. Da clic sobre las fotos minuatura para tener una vista más grande de cada fotografía. ¡Disfrúatlo!</p>
+        td, th { border: 1px solid #CCC; padding: 10px; vertical-align: middle; text-align: center; }
+        table { border: 1px solid black; border-collapse: collapse; width: 100%; }
+        img { width: 100px; height: auto; }
+    </style>
+</head>
+<body>
 
-      <h2>Pozzarello</h2>
-      <p><a href="ventana.html"><img src="fotosmini/ventana_mini.jpg" alt="vista desde la ventana del dormitorio" width="75" height="100"></a> La casa en la que nos alojamos se llamaba Pozzarello y fue construida alrededor del año 1200 como hogar del jardinero que cuidaba los terrenos del castillo aledaño. Las gruesas paredes nos mantenían agradablemente frescos adentro, a pesar del calor abrasador del medio día. Esta es la vista desde la ventana de nuestra habitación.</p>
-
-      <h2>El campo Toscano</h2>
-      <p>Esta es la escena del camino a Montalcino (¡todos los caminos conducen a Montalcino!). Se parece mucho a la escena del camino a Sienna, y al camino hacia la tienda de comestibles. Estábamos rodeados de hermosos paisajes durante la mayor parte del viaje.</p>
-
-      <h2>Sienna</h2>
-      <p>La ciudad más cercana a nuestra villa era Sienna, estaba a unos 30 minutos. Pasamos muchos días explorando las calles empinadas y torcidas, probando la cocina local en restaurantes al aire libre, y parando en la oscuridad y haciendo eco en las iglesias principales o Duomos para escapar del sol.</p>
+    <h1>Aventuras en la Toscana</h1>
+    
+    <table>
+        <tr>
+            <th>Imagen miniatura</th>
+            <th>Lugar (nombre)</th>
+            <th>Fecha y hora aprox.</th>
+            <th>Descripción</th>
+            <th>Mapa de la ubicación</th>
+        </tr>
+        <tr>
+            <td>
+                <a href="fotos/catedral.jpg"><img src="fotosmini/catedral_mini.jpg" alt="Catedral"></a>
+            </td>
+            <td>Catedral de Florencia</td>
+            <td>15 de mayo, 10:30 AM</td>
+            <td>Visita a la catedral con un clima soleado y gran afluencia turística.</td>
+            <!-- Si el mapa abarca varias filas de la tabla, puedes usar rowspan -->
+            <td rowspan="3">
+                <iframe src="https://www.google.com/maps/embed?..." width="150" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <a href="fotos/campo.jpg"><img src="fotosmini/campo_mini.jpg" alt="Campo toscano"></a>
+            </td>
+            <td>Val d'Orcia (Campo)</td>
+            <td>15 de mayo, 04:00 PM</td>
+            <td>Recorrido por los paisajes rurales al Atardecer.</td>
+        </tr>
+        <tr>
+            <td>
+                <a href="fotos/lavanda.jpg"><img src="fotosmini/lavanda_mini.jpg" alt="Lavanda"></a>
+            </td>
+            <td>Colinas de Lavanda</td>
+            <td>16 de mayo, 11:00 AM</td>
+            <td>Paisaje abierto con campos florecidos de temporada.</td>
+        </tr>
+        <tr>
+            <td>
+                <a href="fotos/sienna.jpg"><img src="fotosmini/sienna_mini.jpg" alt="Sienna"></a>
+            </td>
+            <td>Sienna</td>
+            <td>16 de mayo, 04:30 PM</td>
+            <td>Tarde nublada explorando las plazas históricas.</td>
+            <td>
+                <iframe src="https://www.google.com/maps/embed?..." width="150" height="150" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <a href="fotos/ventana.jpg"><img src="fotosmini/ventana_mini.jpg" alt="Ventana"></a>
+            </td>
+            <td>Mirador de la Ventana</td>
+            <td>17 de mayo, 09:00 AM</td>
+            <td>Vista panorámica matutina del valle.</td>
+            <td>
+                <iframe src="https://www.google.com/maps/embed?..." width="150" height="150" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <a href="fotos/postres.jpg"><img src="fotosmini/postres_mini.jpg" alt="Postres"></a>
+            </td>
+            <td>Cafetería Local</td>
+            <td>17 de mayo, 01:00 PM</td>
+            <td>Parada para degustar repostería tradicional italiana.</td>
+            <td>
+                <iframe src="https://www.google.com/maps/embed?..." width="150" height="150" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </td>
+        </tr>
+    </table>
    </body>
 </html>
