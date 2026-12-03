@@ -14,10 +14,11 @@
       /*background-color: hsl(180, 60%, 83%);
      /* background-image: url(./images/bullseye.png);
       background-position: center 200px;*/
-      background-image: url(./images/blackgoose.png);
+      /*background-image: url(./images/blackgoose.png);
       background-repeat: no-repeat;
       background-position: center 100px;
-      background-attachment: fixed;
+      background-attachment: fixed;*/
+      background: hsl(180, 60%, 83%) url(./images/blackgoose.png) center 100px no-repeat fixed;
     }
     p, dl {
       font-size: .875em;
@@ -36,10 +37,16 @@
     }
     #info {
       color: teal;
-      background-image: url(./images/purpledot.png);
+
+      /*background-image: url(./images/purpledot.png);
       background-repeat: repeat-x;
       background-position: center top;
-      background-attachment: fixed;
+      background-attachment: fixed;*/
+      /*background: url(./images/purpledot.gif) center top repeat-x;*/
+      background:
+      url(./images/gooseshadow.png) 90% bottom no-repeat,
+      url(./images/purpledot.gif) left top repeat-y,
+      url(./images/purpledot.gif) right top repeat-y;
     }
     #info p {
       font-style: italic;
