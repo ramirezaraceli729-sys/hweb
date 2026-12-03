@@ -31,6 +31,11 @@ a:hover {
 a:active {
     color:#F00;
 }
+a {
+  text-decoration: none;
+  border-bottom: 1px dotted;
+  padding-bottom: 0.1em;
+}
 
 /* estilos para la sección de introducción */
 #intro {
@@ -80,6 +85,8 @@ a:active {
     background-color: #FFF;
     line-height: 1.5em;
     padding: 1em;
+    border-style: double;
+    border-color: #FFBC53;
 }
 #products h2 {
     font-size: 1.2em;
@@ -91,6 +98,9 @@ a:active {
     font-size: 1em;
     text-transform: uppercase;
     color: #F26521;
+    border-top: #F26521 1px solid;
+    border-left: #F26521 3px solid;
+    padding-left: 1em;
 }
 
 /* estilos para el cuadro de testimonios */
@@ -101,7 +111,8 @@ a:active {
     line-height: 1.5;
     color: #633;
     padding: 1em;
-    padding-right: 55px;
+    padding-left: 55px;
+    border-radius: 20px;
 }
 
 #testimonials h2 {
