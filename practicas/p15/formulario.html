@@ -15,6 +15,9 @@
     <h1>Registro al Concurso &ldquo;Chidos mis Tenis&rdquo;</h1>
 
     <p>¿Quieres cambiar tus viejos tenis por un par personalizado de Tenis Mike&#174;?<br><br>Justifica el por qué tus tenis se <em>tienen que</em> ir y tú puedes ser uno de los diez afortunados ganadores.</p>
+
+    <div id="errores"></div>
+
     <form id="formConcurso" action="http://localhost/hweb/practicas/p09/concurso.php" method="POST">
     
     <fieldset>  
@@ -22,11 +25,11 @@
     <legend><p>Información del Participante</p></legend>
 
     <ul>
-    <li>Nombre: <input type="text" id="name" name="name" maxlength="100"></li>
-    <li>Dirección de E-mail: <input type="email" id="email"name="email" maxlength="50"></li>
-    <li>Número Telefónico: <input type="tel" id="phone" name="phone" maxlength="10"></li>
+    <li>Nombre: <input type="text" id="name" name="name" </li>
+    <li>Dirección de E-mail: <input type="email" id="email"name="email"></li>
+    <li>Número Telefónico: <input type="tel" id="phone" name="phone" ></li>
     <li>Mis tenis son tan feos porque... <br>
-    <textarea id="story" name="story" rows="4" cols="60" maxlength="250"
+    <textarea id="story" name="story" rows="4" cols="60" 
 placeholder="..."></textarea></li>
     </ul>
     </fieldset>
