@@ -1,0 +1,221 @@
+/* Modelo de caja general */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Formateo de texto, colores e imagen de fondo */
+body {
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #1e293b;
+  background-color: #e2e8f0;
+  background-image: url("fondo1.png"), linear-gradient(135deg, #cbd5e1 0%, #f1f5f9 100%);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+ul {
+  list-style-type: none;
+}
+
+/* Encabezado y barra de navegación */
+header {
+  background-color: #0f172a;
+  color: #ffffff;
+  padding: 1rem 1.5rem;
+  border-bottom: 4px solid #2563eb;
+}
+
+.encabezado-interno {
+  max-width: 920px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+header h1 {
+  font-size: 1.6rem;
+  letter-spacing: 0.5px;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+nav a {
+  color: #f8fafc;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.35rem 0.7rem;
+  border-radius: 6px;
+}
+
+nav a:hover {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+/* Contenido principal y bloques con modelo de caja */
+main {
+  max-width: 920px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.bloque {
+  background-color: rgba(255, 255, 255, 0.96);
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 1.5rem 2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+}
+
+.bloque h2 {
+  color: #0f172a;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.bloque h3 {
+  color: #1e40af;
+  margin: 0.5rem 0 0.75rem;
+}
+
+/* Fieldsets y campos del formulario */
+fieldset {
+  border: 1px solid #94a3b8;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+  background-color: #f8fafc;
+}
+
+legend {
+  font-weight: 700;
+  color: #1d4ed8;
+  padding: 0 0.5rem;
+}
+
+.lista-campos li {
+  margin-bottom: 1rem;
+}
+
+.lista-campos label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea,
+select {
+  width: 100%;
+  max-width: 480px;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid #64748b;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: #0f172a;
+  background-color: #ffffff;
+}
+
+textarea {
+  max-width: 100%;
+  resize: vertical;
+}
+
+.grupo-diseno {
+  margin-top: 1rem;
+}
+
+.titulo-grupo {
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.lista-opciones li {
+  margin-bottom: 0.35rem;
+}
+
+.lista-opciones label {
+  cursor: pointer;
+}
+
+/* Mensajes de error dentro del div */
+#errores:not(:empty) {
+  background-color: #fef2f2;
+  border: 1px solid #ef4444;
+  border-left: 5px solid #dc2626;
+  color: #991b1b;
+  border-radius: 6px;
+  padding: 0.85rem 1.1rem;
+  margin-bottom: 1.25rem;
+}
+
+#errores ul {
+  list-style-type: disc;
+  padding-left: 1.4rem;
+}
+
+#errores li {
+  margin-bottom: 0.3rem;
+}
+
+/* Botones y pie de página */
+.botones-form {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+input[type="submit"],
+input[type="reset"] {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+input[type="submit"] {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+input[type="submit"]:hover {
+  background-color: #1d4ed8;
+}
+
+input[type="reset"] {
+  background-color: #e2e8f0;
+  color: #1e293b;
+}
+
+input[type="reset"]:hover {
+  background-color: #cbd5e1;
+}
+
+footer {
+  background-color: #0f172a;
+  color: #e2e8f0;
+  text-align: center;
+  padding: 1.25rem 1rem;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+}
