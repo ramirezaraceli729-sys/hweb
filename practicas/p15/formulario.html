@@ -1,84 +1,131 @@
-<!DOCTYPE html >
-<html>
+<!DOCTYPE html>
+<html lang="es">
   <head>
-    <meta charset="utf-8" >
-    <title>Registro al Concurso</title>
-    <style type="text/css">
-        ol, ul { 
-      list-style-type: none;
-        }
-    </style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tenis Mike® - Registro al Concurso "Chidos mis Tenis"</title>
+    <link rel="stylesheet" href="estilos.css">
   </head>
 
   <body>
+    <header id="inicio">
+      <div class="encabezado-interno">
+        <h1>Tenis Mike®</h1>
+        <nav aria-label="Navegación principal">
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#presentacion">El Concurso</a></li>
+            <li><a href="#registro">Registro</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-    <h1>Registro al Concurso &ldquo;Chidos mis Tenis&rdquo;</h1>
-
-    <p>¿Quieres cambiar tus viejos tenis por un par personalizado de Tenis Mike&#174;?<br><br>Justifica el por qué tus tenis se <em>tienen que</em> ir y tú puedes ser uno de los diez afortunados ganadores.</p>
-
-    <div id="errores"></div>
-
-    <form id="formConcurso" action="http://localhost/hweb/practicas/p09/concurso.php" method="POST">
-    
-    <fieldset>  
-
-    <legend><p>Información del Participante</p></legend>
-
-    <ul>
-    <li>Nombre: <input type="text" id="name" name="name" </li>
-    <li>Dirección de E-mail: <input type="email" id="email"name="email"></li>
-    <li>Número Telefónico: <input type="tel" id="phone" name="phone" ></li>
-    <li>Mis tenis son tan feos porque... <br>
-    <textarea id="story" name="story" rows="4" cols="60" 
-placeholder="..."></textarea></li>
-    </ul>
-    </fieldset>
-
-    <fieldset>
-    <h2>Diseña tus Mike personalizados:</h2>
-
-    <legend><p>Diseño personalizado del Tenis</p></legend>
-
-    <legend><p>Color <em>(escoge uno)</em>:</p></legend>
-      <ul>
-      <li><input type="radio" name="color" value="red">Rojo</li>
-      <li><input type="radio" name="color" value="blue">Azul</li>
-      <li><input type="radio" name="color" value="black">Negro</li>
-      <li><input type="radio" name="color" value="silver">Plateado</li>
-      </ul>
-      
-
-    <legend><p>Características <em>(escoge tantas como quieras)</em>:</p></legend>
-      <ul>
-      <li><input type="checkbox" name="features[]" value="laces">Cordones brillantes</li>
-      <li><input type="checkbox" name="features[]" value="logo">Logo metálico</li>
-      <li><input type="checkbox" name="features[]" value="sole">Suela luminosa</li>
-      <li><input type="checkbox" name="features[]" value="wifi">WiFi integrado</li>
-      </ul>
-
-    <legend><p>Talla</p></legend>
-    <p>Las medidas reflejan el estándar masculino: 
-      <select id="size" name="size">
-      <option value="" selected>seleccionar</option>
-                    <option value="4">4</option>
-                    <option value="5" selected>5</option>
-                    <option value="6">6</option>
-                    <option value="7">7</option>
-                    <option value="8">8</option>
-                    <option value="9">9</option>
-                    <option value="10">10</option>
-                    <option value="11">11</option>  
-    </select>
-  </p>
-  </fieldset>
-
-    <p>
-            <input type="submit">
-            <input type="reset">
+    <main>
+      <section id="presentacion" class="bloque">
+        <h2>Registro al Concurso &ldquo;Chidos mis Tenis&rdquo;</h2>
+        <p>
+          En <strong>Tenis Mike®</strong> diseñamos calzado urbano con estilo y personalidad.
+          ¿Quieres cambiar tus viejos tenis por un par personalizado de Tenis Mike&#174;?
+          Justifica por qué tus tenis se <em>tienen que</em> ir y tú puedes ser uno de los diez
+          afortunados ganadores.
         </p>
-    </form>
+      </section>
+
+      <section id="registro" class="bloque">
+        <h2>Formulario de Participación</h2>
+
+        <!-- Elemento div vacío para mostrar errores en formato HTML -->
+        <div id="errores"></div>
+
+        <form id="formConcurso" action="http://localhost/hweb/practicas/p09/concurso.php" method="POST" novalidate>
+          <fieldset>
+            <legend>Información del Participante</legend>
+
+            <ul class="lista-campos">
+              <li>
+                <label for="name">Nombre:</label>
+                <input type="text" id="name" name="name">
+              </li>
+              <li>
+                <label for="email">Dirección de E-mail:</label>
+                <input type="email" id="email" name="email">
+              </li>
+              <li>
+                <label for="phone">Número Telefónico:</label>
+                <input type="tel" id="phone" name="phone">
+              </li>
+              <li>
+                <label for="story">Mis tenis son tan feos porque...</label>
+                <textarea id="story" name="story" rows="4" cols="60"
+                  placeholder="Escribe tu historia (opcional, máx. 250 caracteres)"></textarea>
+              </li>
+            </ul>
+          </fieldset>
+
+          <fieldset>
+            <legend>Diseño personalizado del Tenis</legend>
+            <h3>Diseña tus Mike personalizados:</h3>
+
+            <div class="grupo-diseno">
+              <p class="titulo-grupo">Color <em>(escoge uno)</em>:</p>
+              <ul class="lista-opciones">
+                <li><label><input type="radio" name="color" value="red"> Rojo</label></li>
+                <li><label><input type="radio" name="color" value="blue" checked> Azul</label></li>
+                <li><label><input type="radio" name="color" value="black"> Negro</label></li>
+                <li><label><input type="radio" name="color" value="silver"> Plateado</label></li>
+              </ul>
+            </div>
+
+            <div class="grupo-diseno">
+              <p class="titulo-grupo">Características <em>(escoge tantas como quieras)</em>:</p>
+              <ul class="lista-opciones">
+                <li><label><input type="checkbox" name="features[]" value="laces"> Cordones brillantes</label></li>
+                <li><label><input type="checkbox" name="features[]" value="logo"> Logo metálico</label></li>
+                <li><label><input type="checkbox" name="features[]" value="sole"> Suela luminosa</label></li>
+                <li><label><input type="checkbox" name="features[]" value="wifi"> WiFi integrado</label></li>
+              </ul>
+            </div>
+
+            <div class="grupo-diseno">
+              <p class="titulo-grupo">Talla</p>
+              <label for="size">Las medidas reflejan el estándar masculino:</label>
+              <select id="size" name="size">
+                <option value="" selected>seleccionar</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+                <option value="11">11</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <p class="botones-form">
+            <input type="submit" value="Enviar registro">
+            <input type="reset" value="Restablecer">
+          </p>
+        </form>
+      </section>
+
+      <section id="contacto" class="bloque">
+        <h2>Contacto</h2>
+        <address>
+          <p>Email: <a href="mailto:contacto@tenismike.mx">contacto@tenismike.mx</a></p>
+          <p>Teléfono: +52 222 133 4455</p>
+        </address>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Tenis Mike®. Todos los derechos reservados.</p>
+    </footer>
 
     <script src="main.js"></script>
-
   </body>
 </html>
